@@ -1,0 +1,17 @@
+{
+  "name": "hari-math-utils",
+  "version": "1.0.1",
+  "description": "A simple mathematical utility package",
+  "main": "index.js",
+  "type": "commonjs",
+  "keywords": [
+    "math",
+    "calculator",
+    "utilities"
+  ],
+  "author": "Hari Prasath",
+  "license": "MIT",
+  "files": [
+    "index.js"
+  ]
+}
